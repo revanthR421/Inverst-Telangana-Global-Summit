@@ -1,0 +1,12 @@
+streamlit
+python-dotenv
+google-genai
+langchain
+langchain-classic
+langchain-community
+langchain-text-splitters
+langchain-huggingface
+faiss-cpu
+rank-bm25
+pypdf
+sentence-transformers
